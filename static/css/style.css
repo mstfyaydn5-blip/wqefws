@@ -1,0 +1,185 @@
+.Home { 
+    background-image: url('../image/header-image.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+}
+ 
+.Home { 
+    color: white;
+}
+
+.Product {
+    background-image: url('../image/imac1.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.carousel-item img {
+    height: 450px;
+    object-fit: contain;
+}
+
+.container {
+    background-image: url(../image/background.svg);
+    background-size: 100% 100;
+
+
+    
+}
+
+.carousel-caption h5, 
+.carousel-caption p {
+    color: black;
+}
+
+  .carousel-control-prev-icon {
+    filter: invert(100%) sepia(100%) saturate(0%) hue-rotate(0deg);
+  }
+
+  /* السهم الأيمن */
+  .carousel-control-next-icon {
+    filter: invert(100%) sepia(100%) saturate(0%) hue-rotate(0deg);
+  }
+
+    .carousel-control-prev-icon,
+  .carousel-control-next-icon {
+    background-color: rgba(0, 0, 0, 0.5); /* خلفية شفافة سوداء */
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+  }
+
+    /* لون النقاط العادية */
+  .carousel-indicators [data-bs-target] {
+    background-color: #888; /* لون رمادي */
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+  }
+
+  /* لون النقطة النشطة */
+  .carousel-indicators .active {
+    background-color: #ffcc00; /* لون ذهبي */
+    width: 18px;
+    height: 18px;
+  }
+
+  .card{
+    margin: auto;
+    align-items: center;
+  }
+
+  .carousel-slide {
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+  }
+
+  .col-md-8{
+ 
+    margin-right:5%;
+  }
+
+  .img1{
+    display: flex;
+    width: 60%;
+    height: auto;
+    margin-left: 25%;
+  }
+
+  .col-md-7 {
+    margin-right:5%;
+  }
+
+  .img3 {
+       display: flex;
+    width: 60%;
+    height: auto;
+    margin-left: 25%;
+  }
+
+  .by-3{
+    text-align: center;
+    
+  }
+
+.myimg{
+   background-image: url('../image/banner1.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.Business{
+  background-color: lightcyan;
+  margin: center;
+  align-items: center;
+  padding: 35px;
+}
+
+.card-img-top {
+  width: 50%;
+  height: 60%;
+
+}
+
+.card{
+  margin-bottom: 10px;
+}
+
+.btn{
+  margin-right: 175px;
+}
+
+.Business1 {
+  margin-left: 500px;
+}
+
+.Business2 {
+  margin-left: 600px;
+}
+
+
+#contact a {
+    transition: 0.3s;
+}
+
+ #contact a:hover {
+    color: #0d6efd; /* اللون الأزرق الافتراضي في Bootstrap */
+ }
+
+footer {
+    color: black;
+    padding: 2rem;
+    text-align: center;
+}
+
+.py-10 {
+   background-color: lightcyan;
+}
+
+/* يخلي كل النصوص داخل قسم Business بالنص */
+.Business {
+  text-align: center;
+  padding-top: 40px;
+  padding-bottom: 20px;
+}
+
+/* العنوان */
+.Business2 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-left: 10px;
+}
+
+/* الوصف */
+.Business1 {
+  font-size: 1.1rem;
+  color: #555;
+  margin-left: 0px;
+}
